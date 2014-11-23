@@ -1,0 +1,1 @@
+The SQLite.swift documentation exists [here](https://github.com/stephencelis/SQLite.swift/blob/master/Documentation/Index.md#sqliteswift-documentation).
