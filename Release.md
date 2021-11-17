@@ -10,3 +10,4 @@
 4. Create a tag (`x.y.z`)
 5. Push tag 
 6. `$ pod trunk push`
+7. Create a GitHub release
