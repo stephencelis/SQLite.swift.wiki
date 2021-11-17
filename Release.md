@@ -1,4 +1,4 @@
-# Release checklist
+# Checklist
 
 1. Green build? Critical bugs/PRs?
 2. Make sure CHANGELOG.md is updated.
